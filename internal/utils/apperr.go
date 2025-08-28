@@ -1,0 +1,15 @@
+package utils
+
+import "errors"
+
+var (
+	ErrUnauthorized = errors.New("unauthorized")
+	ErrForbidden = errors.New("forbidden")
+	ErrNotFound = errors.New("not found")
+	ErrBadRequest = errors.New("bad request")
+	ErrConflict = errors.New("conflict")
+	ErrInternal = errors.New("internal")
+	ErrInvalidSplit = errors.New("invalid split total")
+	ErrNotMember = errors.New("user is not a group member")
+	ErrOwnerRequired = errors.New("owner required for this action")
+)
